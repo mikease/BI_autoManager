@@ -1,14 +1,14 @@
 {
-  "month": "2026-11",
-  "last_audit_at": "2026-11-01 06:57:47",
+  "month": "2026-12",
+  "last_audit_at": "2026-12-01 16:47:18",
   "status": "healthy",
   "user": {
     "uname": "舒峖",
     "mid": 189738098,
     "level": 6,
-    "current_exp": 31185,
+    "current_exp": 31495,
     "next_exp": "--",
-    "money": 617
+    "money": 649
   },
   "tasks_policy": {
     "daily_login": "enabled",
